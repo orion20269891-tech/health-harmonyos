@@ -1,0 +1,28 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#000000"
+    },
+    {
+      "name": "PrimaryBlue",
+      "value": "#81A7FF"
+    },
+    {
+      "name": "AlertRed",
+      "value": "#FF7B74"
+    },
+    {
+      "name": "SafeGreen",
+      "value": "#62D69F"
+    },
+    {
+      "name": "PageBg",
+      "value": "#1D1E1F"
+    },
+    {
+      "name": "CardBg",
+      "value": "#2A2C2F"
+    }
+  ]
+}

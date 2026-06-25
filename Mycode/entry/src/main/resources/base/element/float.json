@@ -1,0 +1,24 @@
+{
+  "float": [
+    {
+      "name": "page_text_font_size",
+      "value": "50fp"
+    },
+    {
+      "name": "elder_title_font_size",
+      "value": "28fp"
+    },
+    {
+      "name": "metric_value_font_size",
+      "value": "44fp"
+    },
+    {
+      "name": "metric_unit_font_size",
+      "value": "20fp"
+    },
+    {
+      "name": "body_font_size",
+      "value": "16fp"
+    }
+  ]
+}
